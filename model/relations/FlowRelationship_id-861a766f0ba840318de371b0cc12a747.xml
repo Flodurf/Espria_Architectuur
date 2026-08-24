@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Client / Mdw gegevnes"
+    id="id-861a766f0ba840318de371b0cc12a747">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-010258627ba84cb68c312590c737ffe8.xml#id-010258627ba84cb68c312590c737ffe8"/>
+</archimate:FlowRelationship>

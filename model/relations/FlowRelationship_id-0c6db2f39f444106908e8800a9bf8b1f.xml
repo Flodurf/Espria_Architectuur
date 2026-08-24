@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Auditlogs"
+    id="id-0c6db2f39f444106908e8800a9bf8b1f">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-22ebf11e59c04609a301e5c1612fbbdc.xml#id-22ebf11e59c04609a301e5c1612fbbdc"/>
+</archimate:FlowRelationship>

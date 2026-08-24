@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SOAP Koppeling met ProActis"
+    id="id-66a7a5a0d4bb42a389f69989627981f6"
+    documentation="SOAP Koppeling met ProActis&#x9;SOAP&#x9;Uitgaand&#x9;Budgethouders&#x9;Versturen van mutaties in de procuratie matrix in Planon naar Proactis, het aanmaken van nieuwe medewerkers in Proactis wanneer deze nog niet bekend zijn&#x9;Planon&#x9;Proactis&#x9;&#x9;&#x9;&#x9;Op basis van de scheduler tool&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-fec2b1ed436a4766bcc113aa7065cd71.xml#id-fec2b1ed436a4766bcc113aa7065cd71"/>
+</archimate:FlowRelationship>

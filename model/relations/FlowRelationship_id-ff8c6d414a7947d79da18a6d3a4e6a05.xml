@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Import AD EA6A"
+    id="id-ff8c6d414a7947d79da18a6d3a4e6a05"
+    documentation="06. Import AD EA6AC&#x9;Active Directory&#x9;Import&#x9;Userid, voornaam en e-mailadres van medewerkers&#x9;Koppelen van userid, voornaam en e-mail adres te koppelen aan medewerker gegevens.&#x9;Active Directory&#x9;Planon&#x9;data/peet/AD/User_Extract_ADS.csv&#x9;&#x9;&#x9;Bestand wordt extern gemaakt door query op AD en door een script naar de import map van Planon gekopieerd&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-cfddcc38dbe2471fa46b9b51745c6991.xml#id-cfddcc38dbe2471fa46b9b51745c6991"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

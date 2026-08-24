@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Indicaties"
+    id="id-f37b8cc81713467ca491fddb15ba0c83">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-50e485a19b2c4b79ad1fe825418a04ab.xml#id-50e485a19b2c4b79ad1fe825418a04ab"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+</archimate:FlowRelationship>

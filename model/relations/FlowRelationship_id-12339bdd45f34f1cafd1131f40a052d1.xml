@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dosisgegevens medicatie"
+    id="id-12339bdd45f34f1cafd1131f40a052d1">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-92517204e35141ab9533e45e01a83171.xml#id-92517204e35141ab9533e45e01a83171"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-8e16bdb503354b6a94ed58c44d17b54b.xml#id-8e16bdb503354b6a94ed58c44d17b54b"/>
+</archimate:FlowRelationship>

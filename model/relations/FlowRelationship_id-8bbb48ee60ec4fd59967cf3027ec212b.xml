@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Journaalposten"
+    id="id-8bbb48ee60ec4fd59967cf3027ec212b">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-de4d35f385254d2db88c94f53d5cb3c1.xml#id-de4d35f385254d2db88c94f53d5cb3c1"/>
+</archimate:FlowRelationship>

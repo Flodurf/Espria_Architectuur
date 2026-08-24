@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Leidinggevenden"
+    id="id-9469ee85081c4fbfaf2b1c2c88214203"
+    documentation="02d.leidinggevenden&#x9;Bestand&#x9;Import&#x9;Leidinggevende en Hogere leidinggevende van kostenplaatsen&#x9;De leidinggevende en hogere leidinggegevende bij kostenplaatsen in de afdelingen tabel inlezen.Voor gebruik bij aanvragen in Planon&#x9;Beaufort&#x9;Planon&#x9;data/peet/bo4/afd/Planon leidinggevenden.csv&#x9;&#x9;&#x9;Bestand wordt vanuit een export map beaufort door een script naar de import map van Planon gekopieerd&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4691caa2bc7d4ee794b0cdcd4cccfcbd.xml#id-4691caa2bc7d4ee794b0cdcd4cccfcbd"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

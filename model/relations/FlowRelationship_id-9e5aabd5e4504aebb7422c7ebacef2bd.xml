@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Import kplts"
+    id="id-9e5aabd5e4504aebb7422c7ebacef2bd"
+    documentation="08c. import kplts&#x9;Bestand&#x9;Import/export&#x9;Kostenplaats, administratie, leidinggevenden&#x9;Aanmaken en bijwerken van kostenplaatsen in de procuratie matrix. &#x9;Exact, Beaufort, Planon&#x9;Planon&#x9;&quot;Exact: data/peet/kplts/exact/Planon_KPLTS.txt&#xD;&#xA;BO4: data/peet/bo4/afd/Planon leidinggevenden.csv&#xD;&#xA;Planon: exp_niet_actief.xml en exp_niet_actief2.csv&quot;&#x9;&#x9;&#x9;Deze koppeling gebruikt een aantal bronnen die in verschillende stappen gebruikt worden.&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4691caa2bc7d4ee794b0cdcd4cccfcbd.xml#id-4691caa2bc7d4ee794b0cdcd4cccfcbd"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

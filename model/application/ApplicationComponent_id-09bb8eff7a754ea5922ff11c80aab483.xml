@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="HBOO"
+    id="id-09bb8eff7a754ea5922ff11c80aab483"
+    documentation="Het programma “Hulp bij Onderaannemers Ons” biedt de mogelijkheid om zorgregels afkomstig van onderaannemers zodanig te bewerken, zodat deze geïmporteerd kunnen worden in Ons. Het programma is dusdanig in te richten zodat er gebruik gemaakt kan worden van zoeklijsten om cliënten, medewerkers, onderaannemers en/of producten om te boeken zodat de zorgregels via een XML bestand ingevoerd kunnen worden in Ons.&#xD;&#xA;&#xD;&#xA;De applicatie kan ook worden gebruikt om zorgregels die geregistreerd zijn in een andere applicatie zodanig te bewerken, zodat deze geïmporteerd kunnen worden in Ons. En daardoor ook gedeclareerd/gefactureerd kunnen worden vanuit Ons."/>

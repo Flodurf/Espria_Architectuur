@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Clientbereik"
+    id="id-d2a95f04e894419399cfaf012713d4ba"
+    documentation="Cliënt (vanaf 2021), Locatie, Medewerker (vanaf 2021). Er staat nu Meldkoppeling, maar er wordt alleen het cliëntbereik meegegeven (Bron Roederick Schoenmakers">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1b2a23bc916b4e828c9fd4c70cdaad92.xml#id-1b2a23bc916b4e828c9fd4c70cdaad92"/>
+</archimate:FlowRelationship>

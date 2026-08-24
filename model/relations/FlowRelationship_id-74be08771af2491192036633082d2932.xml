@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dashboard structuur"
+    id="id-74be08771af2491192036633082d2932">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4691caa2bc7d4ee794b0cdcd4cccfcbd.xml#id-4691caa2bc7d4ee794b0cdcd4cccfcbd"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a5fe1a403b9b435ea814d3537879c692.xml#id-a5fe1a403b9b435ea814d3537879c692"/>
+</archimate:FlowRelationship>

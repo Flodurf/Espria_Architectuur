@@ -1,0 +1,12 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Implementatie/Onderzoeksfase"
+    id="id-173a69441a2e4ef9b9686274ee2c1edd">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a7efc66806804433b229c7711219a756.xml#id-a7efc66806804433b229c7711219a756"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1170db5f9eae4084a690f207b2bedc46.xml#id-1170db5f9eae4084a690f207b2bedc46"/>
+</archimate:AssociationRelationship>

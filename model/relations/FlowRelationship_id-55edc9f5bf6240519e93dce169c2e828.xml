@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="REST Koppelling CMDB informatie"
+    id="id-55edc9f5bf6240519e93dce169c2e828"
+    documentation="REST Koppelling CMDB informatie&#x9;REST API Planon&#x9;Inkomend en Uitgaand&#x9;CI's gekoppeld aan medewerker&#x9;Alle in de CMDB gekoppelde CI's van een medewerker uit dienst ophalen zodat deze in een mail naar de leidinggevende gestuurd kunnen worden om deze te informeren over welke middelen er ingeleverd moeten worden.&#x9;Planon&#x9;ROSS ITStore &#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eee6faa12ea34c37be152f1702489675.xml#id-eee6faa12ea34c37be152f1702489675"/>
+</archimate:FlowRelationship>

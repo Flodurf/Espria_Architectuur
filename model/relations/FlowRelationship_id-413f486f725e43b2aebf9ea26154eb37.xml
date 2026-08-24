@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="AD"
+    id="id-413f486f725e43b2aebf9ea26154eb37"
+    documentation="Medewerkersgegevens - SFTP">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4691caa2bc7d4ee794b0cdcd4cccfcbd.xml#id-4691caa2bc7d4ee794b0cdcd4cccfcbd"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1b2a23bc916b4e828c9fd4c70cdaad92.xml#id-1b2a23bc916b4e828c9fd4c70cdaad92"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,17 @@
+<canvas:CanvasModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:canvas="http://www.archimatetool.com/archimate/canvas"
+    name="Canvas: applicatielandschap GGZ Drenthe"
+    id="id-035097ba06cd4130ab7c629fcd8d1955">
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-81522eee51e14fc2b3f9eed005856656"
+      name="Image"
+      imagePath="images/_Tv58YG8AEfGDAMAK0Job1Q.png">
+    <bounds
+        x="12"
+        y="132"
+        width="2599"
+        height="1118"/>
+  </children>
+</canvas:CanvasModel>

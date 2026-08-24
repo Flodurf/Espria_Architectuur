@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="EXP bevoegden"
+    id="id-add8614bba704ac5bcf66da9d672a29d"
+    documentation="12a EXP Bevoegden&#x9;Bestand&#x9;Export&#x9;Gebruikersnaam, kostenplaats en gebruikersgroep&#x9;Gegevens van medewerkers met de bevoegdheid voor het aanvragen van account of het aanvragen van wachtwoord resets klaar zetten voor ITStore zodat deze op de ICT Servicepagina ook geautoriseerd kunnen worden voor het doen van wachtwoord resets.&#x9;Planon&#x9;ROSS ITStore &#x9;&quot;data/peet/ROSS/Aanvraag accounts.csv&#xD;&#xA;en&#xD;&#xA;data/peet/ROSS/Wachtwoord resetten en deblokkering.csv&quot;&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eee6faa12ea34c37be152f1702489675.xml#id-eee6faa12ea34c37be152f1702489675"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Datalake (Connect for analytics)"
+    id="id-09842107e37d445bba0c1040d51d0ca0"
+    documentation="Datalake (Connect for analytics)&#x9;oData&#x9;Uitgaand&#x9;Alle Planon data&#x9;Database voor BI toepassingen die gescynchorniseerd wordt met de Planon database.&#x9;Planon&#x9;&#x9;&#x9;&#x9;&#x9;BI Team heeft hier toegang toe, er zijn nog geen rapportage in productie.&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:Representation"
+      href="Representation_id-5cf0871898694a62ab88063c779d0548.xml#id-5cf0871898694a62ab88063c779d0548"/>
+</archimate:AssociationRelationship>

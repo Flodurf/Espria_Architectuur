@@ -1,0 +1,14 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Basis Applicatie component"
+    id="id-c70b8fa7206d40f8a75be03936ff7043">
+  <properties
+      key="prop 1"
+      value="leveranciersnaam"/>
+  <properties
+      key="prop 2"
+      value="Contrattype"/>
+  <properties
+      key="prop etc"
+      value="Eigenaar"/>
+</archimate:ApplicationComponent>

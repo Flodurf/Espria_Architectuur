@@ -1,0 +1,41 @@
+<canvas:CanvasModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:canvas="http://www.archimatetool.com/archimate/canvas"
+    name="Overzicht cliëntstromen ketencommunicatie Amsterdam"
+    id="id-229c95bfafcb427ea3ee274c1ee88af0">
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-07de3cacd7d84d8cb155ff8787da2043"
+      name="Image"
+      imagePath="images/_Ux4NQABTEfGi06SAkrkgJg.png">
+    <bounds
+        x="60"
+        y="96"
+        width="1003"
+        height="655"/>
+  </children>
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-77dcea6d14944a4ba341ad743d8864a7"
+      name="Image"
+      imagePath="images/_e1m8AABTEfGi06SAkrkgJg.png">
+    <bounds
+        x="84"
+        y="768"
+        width="930"
+        height="604"/>
+  </children>
+  <children
+      xsi:type="canvas:CanvasModelSticky"
+      id="id-50f7eda13f844466a3e34a1ded82dc58"
+      fillColor="#ffff95"
+      content="Input Frits Bosman"
+      borderColor="#C0C0C0"
+      textPosition="1">
+    <bounds
+        x="96"
+        y="29"
+        width="229"
+        height="63"/>
+  </children>
+</canvas:CanvasModel>

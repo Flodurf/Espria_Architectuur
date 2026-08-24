@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="AMO &amp; Toedieninslijsten"
+    id="id-bebc72ce76314b50acf53cbdf63c401e">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-8d4f826bd03b4f63a6a14e1fa7624cec.xml#id-8d4f826bd03b4f63a6a14e1fa7624cec"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-8e16bdb503354b6a94ed58c44d17b54b.xml#id-8e16bdb503354b6a94ed58c44d17b54b"/>
+</archimate:FlowRelationship>

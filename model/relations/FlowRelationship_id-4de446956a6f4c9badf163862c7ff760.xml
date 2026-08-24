@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="voedt inzichten"
+    id="id-4de446956a6f4c9badf163862c7ff760">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-61067c7bcbf0407bbc6e120fe57a29ca.xml#id-61067c7bcbf0407bbc6e120fe57a29ca"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ffa969bbdb774218983bfa7d0a50f0f4.xml#id-ffa969bbdb774218983bfa7d0a50f0f4"/>
+</archimate:FlowRelationship>

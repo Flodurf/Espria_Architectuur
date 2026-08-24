@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Exact-Dept-Import"
+    id="id-69c5c03f17224b42b1ce1d609974a68c"
+    documentation="01.Exact-Dept-Import&#x9;Bestand&#x9;Import&#x9;Kostenplaatsen en administratie&#x9;Aanmaken en bijwerken kostenplaats gegevens in de afdelingen tabel van Planon&#x9;Exact&#x9;Planon&#x9;data/peet/kplts/exact/Planon_KPLTS.txt&#x9;&#x9;&#x9;Bestand wordt vanuit een export uit Exact door een script naar de import map van Planon gekopieerd&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-de4d35f385254d2db88c94f53d5cb3c1.xml#id-de4d35f385254d2db88c94f53d5cb3c1"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4691caa2bc7d4ee794b0cdcd4cccfcbd.xml#id-4691caa2bc7d4ee794b0cdcd4cccfcbd"/>
+</archimate:FlowRelationship>

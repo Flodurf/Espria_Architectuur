@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Asynchrone Communicatie"
+    id="id-5a72784be41e41c9a09e1bf63a2f5871">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-737cbc35960b410e9978133b768c56a7.xml#id-737cbc35960b410e9978133b768c56a7"/>
+  <target
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-b9e382bb13ac4551a9897f9aa2a29e92.xml#id-b9e382bb13ac4551a9897f9aa2a29e92"/>
+</archimate:TriggeringRelationship>

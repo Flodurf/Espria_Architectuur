@@ -1,0 +1,11 @@
+<archimate:AggregationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-9edfb81dd174418783baeaeac7cffac4">
+  <source
+      xsi:type="archimate:Driver"
+      href="Driver_id-7ac5557b2e174012afc932af5037c387.xml#id-7ac5557b2e174012afc932af5037c387"/>
+  <target
+      xsi:type="archimate:Driver"
+      href="Driver_id-71df1d69c35946c69ba6049a6bcd5fc4.xml#id-71df1d69c35946c69ba6049a6bcd5fc4"/>
+</archimate:AggregationRelationship>

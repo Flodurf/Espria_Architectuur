@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SOAP Koppeling ROSS ITStore"
+    id="id-396e1379e9b943e39a959982b292b667"
+    documentation="SOAP Koppeling ROSS ITStore&#x9;SOAP&#x9;Inkomend&#x9;Meldingen&#x9;Registratie van acties die door ROSS ITStore zijn uitgevoerd, zoals wachtwoord resets het aanmaken van nieuwe medewerkers het upgraden van een account. Het aanmaken van meldingen en werkorders voor medewerkers die uitdienst zijn zodat alle bekende autorisaties ingetrokken worden. Meldingen lege batterij polsalarm, die via mail binnen komen.&#x9;ROSS ITStore intern Planon&#x9;Planon&#x9;&#x9;&#x9;&#x9;Specifiek gemaakt voor dit doel&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eee6faa12ea34c37be152f1702489675.xml#id-eee6faa12ea34c37be152f1702489675"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

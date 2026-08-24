@@ -1,0 +1,5 @@
+<archimate:Deliverable
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Waar draait het op"
+    id="id-64114d70cd0345f4b533be4993a8e659"
+    documentation="Waar draait het op? (Cloud, On-premise, containers/Kubernetes, databases, CDN)."/>

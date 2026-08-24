@@ -1,0 +1,12 @@
+<archimate:AssignmentRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Beoordelen rapportage"
+    id="id-d5582fb139974631ab9fde3a52662b7a">
+  <source
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-d0bf497ff8dc42d79cf93dd35fca592c.xml#id-d0bf497ff8dc42d79cf93dd35fca592c"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-27fb807f156e4602a7c67f150f475d82.xml#id-27fb807f156e4602a7c67f150f475d82"/>
+</archimate:AssignmentRelationship>

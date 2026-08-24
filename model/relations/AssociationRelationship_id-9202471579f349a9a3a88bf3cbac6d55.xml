@@ -1,0 +1,12 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Is hier een relatie"
+    id="id-9202471579f349a9a3a88bf3cbac6d55">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-e286280df766455883fc3456faa7565e.xml#id-e286280df766455883fc3456faa7565e"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-7ddc291fc34d40b69f05511e7f028431.xml#id-7ddc291fc34d40b69f05511e7f028431"/>
+</archimate:AssociationRelationship>

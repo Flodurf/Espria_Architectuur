@@ -1,0 +1,5 @@
+<archimate:ApplicationInteraction
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ONS Api"
+    id="id-f7f4d3e84a6a49eaba7c686512035e1f"
+    documentation="https://ons-api.nl/&#xD;&#xA;Met Ons API kan een extern systeem calls doen via een API-structuur. Het is ontwikkeld om data op te halen en te plaatsen in systemen van zorgorganisaties. Hierdoor bestaat de mogelijkheid om een koppeling tussen een Nedap Healthcare omgeving en een extern systeem te maken."/>

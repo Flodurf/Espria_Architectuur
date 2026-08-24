@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Na boeking kostenplaats"
+    id="id-e8a8773f9d4e42e68a15f8109acfc511">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-de4d35f385254d2db88c94f53d5cb3c1.xml#id-de4d35f385254d2db88c94f53d5cb3c1"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d22adfeb16824315a49f7c5c2b6638d0.xml#id-d22adfeb16824315a49f7c5c2b6638d0"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="heeft"
+    id="id-194f9bf1ac2144a5b8038909e2f23b4d">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-c54f4bc317454136bf7f96c91b5f4d58.xml#id-c54f4bc317454136bf7f96c91b5f4d58"/>
+  <target
+      xsi:type="archimate:Product"
+      href="Product_id-9314edbc7e5b478b9a9bb7195862a8aa.xml#id-9314edbc7e5b478b9a9bb7195862a8aa"/>
+</archimate:AssociationRelationship>

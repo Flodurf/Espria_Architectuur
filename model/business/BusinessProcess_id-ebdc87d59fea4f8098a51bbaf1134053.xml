@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Een lege GIT-repository klaarzetten"
+    id="id-ebdc87d59fea4f8098a51bbaf1134053"
+    documentation="Stap 3: Een lege Git-repository klaarzetten&#xD;&#xA;&#xD;&#xA;Maak een nieuwe Git-repository aan op een Git-server naar keuze (GitHub, GitLab, Bitbucket, of een eigen on-premise server). Laat deze leeg — coArchi vult hem zelf. Let op: je hebt de Git-URL nodig (meestal eindigend op .git), niet de webpagina-URL van de repo. &#xD;&#xA;GitHub"/>

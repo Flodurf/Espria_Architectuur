@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Infogrip OnsDB"
+    id="id-a6551dee78a14946911a0711b7b20587"
+    documentation="OnsDB is een applicatie, die wordt beheerd door Nedap, die het mogelijk maakt data vanuit Ons naar een lokale SQL server database te downloaden. De OnsDB applicatie benaderd de Ons streaming API waarmee in bulk grote hoeveelheid data kan worden opgehaald vanaf de Ons server. OnsDB wordt ingezet binnen het Infogrip platform voor het ophalen van Ons data voor Infogrip rapportages als voor koppelingen uitgevoerd vanaf het Infogrip Koppelplatform Infozorg."/>

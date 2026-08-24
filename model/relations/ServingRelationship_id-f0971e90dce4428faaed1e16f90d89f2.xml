@@ -1,0 +1,12 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Toestemmingscontrole"
+    id="id-f0971e90dce4428faaed1e16f90d89f2">
+  <source
+      xsi:type="archimate:Node"
+      href="Node_id-ce742573108547828efd32b06cbec22f.xml#id-ce742573108547828efd32b06cbec22f"/>
+  <target
+      xsi:type="archimate:Node"
+      href="Node_id-4a9b2d99cb5c45fb9a26e64e60d9071e.xml#id-4a9b2d99cb5c45fb9a26e64e60d9071e"/>
+</archimate:ServingRelationship>

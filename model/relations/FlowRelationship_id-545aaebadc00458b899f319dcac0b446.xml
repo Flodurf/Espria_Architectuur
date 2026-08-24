@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SOAP Koppeling ROSS ITStore"
+    id="id-545aaebadc00458b899f319dcac0b446"
+    documentation="SOAP Koppeling ROSS ITStore&#x9;SOAP&#x9;Inkomend&#x9;Medewerkergegevens&#x9;Aanmaken of updaten van medewerker gegevens in Planon afhankelijk van deze al door Beaufort zijn aangeleverd of niet.&#x9;ROSS ITStore &#x9;Planon&#x9;&#x9;&#x9;&#x9;Specifiek gemaakt voor dit doel&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eee6faa12ea34c37be152f1702489675.xml#id-eee6faa12ea34c37be152f1702489675"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

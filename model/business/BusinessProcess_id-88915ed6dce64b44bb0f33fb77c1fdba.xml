@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Werken met het gedeelde model"
+    id="id-88915ed6dce64b44bb0f33fb77c1fdba"
+    documentation="Stap 5: Werken met het gedeelde model&#xD;&#xA;- Wijzigingen opslaan zoals je gewend bent&#xD;&#xA;- Commit Changes om lokaal een versie vast te leggen (kan offline)&#xD;&#xA;- Publish Changes om je wijzigingen naar de server te sturen zodat anderen ze kunnen ophalen"/>

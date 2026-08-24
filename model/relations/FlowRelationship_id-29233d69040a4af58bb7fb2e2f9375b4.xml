@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="MS Licentie"
+    id="id-29233d69040a4af58bb7fb2e2f9375b4"
+    documentation="06b. MS Licentie&#x9;Active Directory&#x9;Import&#x9;MS Licentie gekoppeld aan medewerker&#x9;Importeren MS licentie bij medewerker&#x9;Active Directory&#x9;Planon&#x9;data/peet/ROSS/persona.csv&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-cfddcc38dbe2471fa46b9b51745c6991.xml#id-cfddcc38dbe2471fa46b9b51745c6991"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+</archimate:FlowRelationship>

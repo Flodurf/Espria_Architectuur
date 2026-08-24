@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Publiceer je lokale model"
+    id="id-d87fbad23445451583ab7c2dc8879302"
+    documentation="Stap 4: Je lokale model publiceren&#xD;&#xA;- Open je bestaande model in Archi&#xD;&#xA;- Ga naar Collaboration → Add local model to workspace and publish&#xD;&#xA; -Vul in het dialoogvenster de Git-URL en je inloggegevens (gebruikersnaam/wachtwoord of token, evt. SSH-sleutel) in&#xD;&#xA;- Archi voegt het model toe aan de &quot;Collaboration Workspace&quot; en publiceert het naar de server"/>

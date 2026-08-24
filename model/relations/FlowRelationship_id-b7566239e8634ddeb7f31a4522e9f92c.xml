@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rapportage"
+    id="id-b7566239e8634ddeb7f31a4522e9f92c">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d22adfeb16824315a49f7c5c2b6638d0.xml#id-d22adfeb16824315a49f7c5c2b6638d0"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a5fe1a403b9b435ea814d3537879c692.xml#id-a5fe1a403b9b435ea814d3537879c692"/>
+</archimate:FlowRelationship>

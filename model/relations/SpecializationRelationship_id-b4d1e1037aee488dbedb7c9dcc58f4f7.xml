@@ -1,0 +1,11 @@
+<archimate:SpecializationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-b4d1e1037aee488dbedb7c9dcc58f4f7">
+  <source
+      xsi:type="archimate:Capability"
+      href="Capability_id-45abf9f62d41407280cb48e327faa09c.xml#id-45abf9f62d41407280cb48e327faa09c"/>
+  <target
+      xsi:type="archimate:Capability"
+      href="Capability_id-8c52d1b8e97848e599cece30ec3b1779.xml#id-8c52d1b8e97848e599cece30ec3b1779"/>
+</archimate:SpecializationRelationship>

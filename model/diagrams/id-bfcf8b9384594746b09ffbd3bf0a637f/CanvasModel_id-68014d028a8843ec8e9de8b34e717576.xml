@@ -1,0 +1,52 @@
+<canvas:CanvasModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:canvas="http://www.archimatetool.com/archimate/canvas"
+    name="Overzicht Informatielandschappen Evian 2026"
+    id="id-68014d028a8843ec8e9de8b34e717576">
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-06fd08c49d5d4842b4611665ed2de1b1"
+      name="Image"
+      imagePath="images/_VwEwUABSEfGi06SAkrkgJg.png">
+    <bounds
+        x="84"
+        y="744"
+        width="1008"
+        height="637"/>
+  </children>
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-a8a8c290b9b047f8945b533c7b071d6b"
+      name="Image"
+      imagePath="images/_eC1QsABSEfGi06SAkrkgJg.png">
+    <bounds
+        x="1152"
+        y="72"
+        width="999"
+        height="652"/>
+  </children>
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-47616ee8f57b4555b6a5060d2bc7a448"
+      name="Image"
+      imagePath="images/_o_hAsABSEfGi06SAkrkgJg.png">
+    <bounds
+        x="72"
+        y="72"
+        width="907"
+        height="634"/>
+  </children>
+  <children
+      xsi:type="canvas:CanvasModelSticky"
+      id="id-16b462760ee147f5a6ca1f4a13012ea4"
+      fillColor="#ffff95"
+      content="Input Frits Bosman"
+      borderColor="#C0C0C0"
+      textPosition="1">
+    <bounds
+        x="72"
+        y="4"
+        width="224"
+        height="69"/>
+  </children>
+</canvas:CanvasModel>

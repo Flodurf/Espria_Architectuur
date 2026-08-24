@@ -1,0 +1,12 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Validatie"
+    id="id-13b90eeb16874c3cad45ce69236eb639">
+  <source
+      xsi:type="archimate:TechnologyFunction"
+      href="TechnologyFunction_id-66856063dfd74a208a64e5f5bcfa94ba.xml#id-66856063dfd74a208a64e5f5bcfa94ba"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-14b69cd6ca9f424d922c494956cad1e2.xml#id-14b69cd6ca9f424d922c494956cad1e2"/>
+</archimate:ServingRelationship>

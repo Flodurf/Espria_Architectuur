@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Downlad co-arch plug-in"
+    id="id-76340f75218d44b691cad2b479fddfcf"
+    documentation="Stap 2: coArchi-plugin installeren&#xD;&#xA;- Download de coArchi-plugin via de Archi Plug-ins pagina op archimatetool.com &#xD;&#xA;- Installeer het in Archi via Help → Manage Plug-ins (of plaats het .jar-bestand in de plugins-map van je Archi-installatie)&#xD;&#xA;- Herstart Archi zodat het menu-item &quot;Collaboration&quot; verschijnt"/>

@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="kplts (naams)wijziging"
+    id="id-8298e1c7daee4f9e8d6c00e21967bac1"
+    documentation="08e. kpltswijzig&#x9;Bestand&#x9;Export&#x9;Kostenplaats nr en naam&#x9;Naamswijzigingen doorgevoerd in de Procuratie matrix exporteren als CSV voor Exact.&#x9;Planon&#x9;Exact&#x9;data/peet/kplts/naamswijziging/kostenplaatsnaamswijzigingen.csv&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-de4d35f385254d2db88c94f53d5cb3c1.xml#id-de4d35f385254d2db88c94f53d5cb3c1"/>
+</archimate:FlowRelationship>

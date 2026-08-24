@@ -1,0 +1,5 @@
+<archimate:ApplicationService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ONS Ketenverkeer"
+    id="id-21698dd4ee1a409c9db425e10d504348"
+    documentation="Ons Ketenverkeer is de module van Ons die het mogelijk maakt (semi-)geautomatiseerd zorginhoudelijke informatie uit te wisselen tussen verschillende zorginstellingen.&#xD;&#xA;Eén van de mogelijkheden is het uitwisselen van Labuitslagen die dan direct in het dossier van de client worden verwerkt.&#xD;&#xA;De visie is dat de inbox van Ons Ketenverkeer uitgroeit tot een berichtencentrum:&#xD;&#xA;Waarin alle ketencommunicatie is terug te vinden, zodat wanneer nodig de communicatie op een centraal punt kan worden ingezien.&#xD;&#xA;Dat fungeert als een soort poortwachter, die bepaalt welke ketenberichten onderdeel moeten uitmaken van een dossier en welke niet."/>

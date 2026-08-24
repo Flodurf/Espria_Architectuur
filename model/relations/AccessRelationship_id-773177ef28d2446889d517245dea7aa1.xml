@@ -1,0 +1,13 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rpportage over OnsDB"
+    id="id-773177ef28d2446889d517245dea7aa1"
+    documentation="OnsDB wordt alleen gevuld door Nedap vanuit de Ons Productieomgeving&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d22adfeb16824315a49f7c5c2b6638d0.xml#id-d22adfeb16824315a49f7c5c2b6638d0"/>
+  <target
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-4351510cc5ab414fa91f6083063896ab.xml#id-4351510cc5ab414fa91f6083063896ab"/>
+</archimate:AccessRelationship>

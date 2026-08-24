@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Encryptie &amp; HTTPS"
+    id="id-572ce74dd73a442f92b59634e99b96c4">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-61067c7bcbf0407bbc6e120fe57a29ca.xml#id-61067c7bcbf0407bbc6e120fe57a29ca"/>
+  <target
+      xsi:type="archimate:Node"
+      href="Node_id-4a9b2d99cb5c45fb9a26e64e60d9071e.xml#id-4a9b2d99cb5c45fb9a26e64e60d9071e"/>
+</archimate:FlowRelationship>

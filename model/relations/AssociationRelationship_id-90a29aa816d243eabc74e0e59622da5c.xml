@@ -1,0 +1,12 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="vraag akkoord"
+    id="id-90a29aa816d243eabc74e0e59622da5c">
+  <source
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-ef9ce42b03c94dfb8f7514d7d5105613.xml#id-ef9ce42b03c94dfb8f7514d7d5105613"/>
+  <target
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-c54f4bc317454136bf7f96c91b5f4d58.xml#id-c54f4bc317454136bf7f96c91b5f4d58"/>
+</archimate:AssociationRelationship>

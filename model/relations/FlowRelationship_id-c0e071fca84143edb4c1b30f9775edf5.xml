@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="REST Koppelling kostenplaatsen ITStore"
+    id="id-c0e071fca84143edb4c1b30f9775edf5"
+    documentation="REST Koppelling kostenplaatsen ITStore&#x9;REST API Planon&#x9;Inkomend en Uitgaand&#x9;Kostenplaats nr en naam. SLA Klant.&#x9;Kostenplaats inforrmatie in het AD en om te bepalen bij welke zorgorganisatie een medewerker werkt om zo juiste account aan te maken. Informatie wordt van hieruit ook doorgestuurd naar Esprianet om medewerkers aan de juiste organisatie te koppelen.&#x9;Planon&#x9;ROSS ITStore &#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ad8f64b2823948bab5383d4f88a38218.xml#id-ad8f64b2823948bab5383d4f88a38218"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eee6faa12ea34c37be152f1702489675.xml#id-eee6faa12ea34c37be152f1702489675"/>
+</archimate:FlowRelationship>

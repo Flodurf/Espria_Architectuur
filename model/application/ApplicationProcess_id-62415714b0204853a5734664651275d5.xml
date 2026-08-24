@@ -1,0 +1,5 @@
+<archimate:ApplicationProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Installeer Git"
+    id="id-62415714b0204853a5734664651275d5"
+    documentation="Windows&#xD;&#xA;1. Ga naar https://git-scm.com/download/win&#xD;&#xA;2. De download start automatisch (of kies de juiste 32-bit/64-bit versie)&#xD;&#xA;3. Open het gedownloade installatiebestand&#xD;&#xA;4. Doorloop de installatiewizard — de standaardopties zijn voor de meeste gebruikers prima. Let eventueel op deze keuzes:&#xD;&#xA;&#x9;- Default editor: kies iets vertrouwds (bijv. Notepad++ of VS Code als je dat hebt, anders staat standaard Vim ingesteld wat onwennig kan zijn)&#xD;&#xA;&#x9;- PATH environment: kies &quot;Git from the command line and also from 3rd-party software&quot; (meestal de standaard)&#xD;&#xA;5. Na installatie: open Git Bash of Command Prompt en typ git --version om te controleren of het werkt"/>

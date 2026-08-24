@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ysis (copy)"
+    id="id-df3802e0da2e444d8f2ad1f62549a8ea"
+    documentation="Behandeldopssier GRZ, staat los van ONS bij Icare (want niet in beheer itt Evian). Bij migratie naar één ONS is het de boedeling dat Ysis wordt opgenomen in dat ene ONS. Nu nog in gebruik omdat bepaalde functionaliteiten in ONS ontbreken die behandeldossier wel heeft."/>

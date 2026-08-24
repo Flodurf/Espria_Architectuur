@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mdw gegevens"
+    id="id-227c21bb94e143d693d206710b5d45ba">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-81520dcfcfe34e41b5160c4d3e912843.xml#id-81520dcfcfe34e41b5160c4d3e912843"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-030b79f1b7d84743a410daf001f111eb.xml#id-030b79f1b7d84743a410daf001f111eb"/>
+</archimate:FlowRelationship>

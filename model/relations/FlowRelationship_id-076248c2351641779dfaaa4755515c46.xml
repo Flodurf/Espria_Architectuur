@@ -1,0 +1,13 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SSO"
+    id="id-076248c2351641779dfaaa4755515c46"
+    documentation="Ons Dossier, Ons Dossier app, Triasweb - Veilig Incident Melden. Er gaan geen gegevens van Triasweb naar Ons, slechts SSO (Bron Naam: Roderick Schoenmaeckers, Functie: Functioneel Beheerder Icare, mailto:roderick.schoenmaeckers@icare.nl)&#xD;&#xA;">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1b2a23bc916b4e828c9fd4c70cdaad92.xml#id-1b2a23bc916b4e828c9fd4c70cdaad92"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6.xml#id-ba6cd4c6d6bf4fd8888dbed67ae1c3e6"/>
+</archimate:FlowRelationship>

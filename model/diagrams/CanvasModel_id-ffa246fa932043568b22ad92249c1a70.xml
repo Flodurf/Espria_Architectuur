@@ -1,0 +1,17 @@
+<canvas:CanvasModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:canvas="http://www.archimatetool.com/archimate/canvas"
+    name="DWAAN! Asyn Comm - by Ramona Bruins"
+    id="id-ffa246fa932043568b22ad92249c1a70">
+  <children
+      xsi:type="canvas:CanvasModelImage"
+      id="id-153af86b51b34b72a846e6f7a67d49f1"
+      name="Image"
+      imagePath="images/_0ef18J-GEfGcqswJDUkCXQ.png"
+      documentation="Dat is zeker geen makkelijke opgave. Er is ook geen duidelijke focus binnen de gezonde Marke en om die uit de berg online info te destilleren, is een uitdaging. Ik zit in de digitaliseringswerkgroep van de Gezonde Marke en heb ook nog steeds niet duidelijk wat die groep gaat doen en opleveren. Fimke is drukdoende met dat inwonersplatvorm, maar trekt hierin eigenlijk haar eigen pad.  Ik zal er de komende dagen ff op broeden, maar ter inspiratie stuur ik je hieronder de architectuur van DWAAN! a-synchrone communicatie waar ik nog mee bezig ben. Wellicht helpt die bij het “hoe geef ik deze chaos weer” denkproces 😊">
+    <bounds
+        y="12"
+        width="2265"
+        height="1843"/>
+  </children>
+</canvas:CanvasModel>
