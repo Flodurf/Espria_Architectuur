@@ -1,0 +1,5 @@
+<archimate:ApplicationInteraction
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Merge met Master"
+    id="id-750d689621b245ceae14560d84db4602"
+    documentation="In Archi:&#xD;&#xA;&#xD;&#xA;- Rechtsklik op je repository in het Collaboration-paneel&#xD;&#xA;- Kies Branches → New Branch (of vergelijkbaar, afhankelijk van je versie)&#xD;&#xA;- Geef de branch een naam (bijv. Reimara-Backoffice-branch)&#xD;&#xA;- Werk op die branch verder — commits en publishes gaan dan naar die branch, niet naar master&#xD;&#xA;- Als je tevreden bent: merge je de branch terug naar master (dit kan via Archi zelf, maar bij complexere merges is het soms handiger dit via GitHub's web-interface te doen, zie hieronder)"/>

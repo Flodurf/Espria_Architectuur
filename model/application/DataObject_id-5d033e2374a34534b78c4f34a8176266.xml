@@ -1,0 +1,5 @@
+<archimate:DataObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Feature Branch"
+    id="id-5d033e2374a34534b78c4f34a8176266"
+    documentation="Een feature-branch maak je aan als je (of een collega) een grotere wijziging wilt doen zonder direct de hoofdversie te raken — bijvoorbeeld het herstructureren van een deel van het Espria-integratielandschap"/>

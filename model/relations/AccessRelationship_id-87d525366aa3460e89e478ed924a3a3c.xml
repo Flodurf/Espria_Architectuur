@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Bij grote, te bespreken wijzigingen"
+    id="id-87d525366aa3460e89e478ed924a3a3c">
+  <source
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-8f13681049ad417e83ae0cd5d1d4ba7d.xml#id-8f13681049ad417e83ae0cd5d1d4ba7d"/>
+  <target
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-5d033e2374a34534b78c4f34a8176266.xml#id-5d033e2374a34534b78c4f34a8176266"/>
+</archimate:AccessRelationship>
