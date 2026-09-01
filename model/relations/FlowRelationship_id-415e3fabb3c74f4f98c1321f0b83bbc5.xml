@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Naam van de relatie"
     id="id-415e3fabb3c74f4f98c1321f0b83bbc5">
   <source
       xsi:type="archimate:ApplicationComponent"
